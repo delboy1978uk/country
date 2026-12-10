@@ -92,7 +92,7 @@ class CountryList
                 'name' => 'Argentina',
                 'numcode' => 32,
                 'flag' => 'Argentina-Flag.png',
-                'timezone' => 'America/Buenos_Aires',
+                'timezone' => 'America/Argentina/Buenos_Aires',
             ],
             'AM' => [
                 'id' => 'ARM',
